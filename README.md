@@ -18,10 +18,10 @@ Database:PostgreSQL
 QR Code: QR Code Generation and scanning
 
 **Team Members**
-1. Unnati Borse(project coordinator)
-2. Pooja Deore(scrum master)
+1. unnatiborse07(project coordinator)
+2. deorepooja597-beep(scrum master)
 3. Rupali Wagh(developer)
-4. Aditi Ahire(tester)
+4. ahireaditi21-jpg(tester)
 
 **Project Management**
 The project follows the scrum methodology. Tasks are divided among team members, developed individually and integrated into the main project. 
