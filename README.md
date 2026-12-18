@@ -20,7 +20,7 @@ QR Code: QR Code Generation and scanning
 **Team Members**
 1. unnatiborse07(project coordinator)
 2. deorepooja597-beep(scrum master)
-3. Rupali Wagh(developer)
+3. rupaliwagh06(developer)
 4. ahireaditi21-jpg(tester)
 
 **Project Management**
