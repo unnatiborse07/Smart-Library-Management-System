@@ -24,4 +24,4 @@ QR Code: QR Code Generation and scanning
 4. ahireaditi21-jpg(tester)
 
 **Project Management**
-The project follows the scrum methodology. Tasks are divided among team members, developed individually and integrated into the main project. 
+The project follows the scrum methodology. Tasks are divided among team members, developed individually and integrated into the main project.
